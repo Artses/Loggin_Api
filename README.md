@@ -148,3 +148,5 @@ make clean
 ## 🤝 Contributing
 
 If you wish to contribute or report issues regarding log orchestration and management, please visit the main C# repository: [Artses/Loggin](https://github.com/Artses/Loggin).
+
+[![License: CC BY-NC 4.0](https://shields.io)](https://creativecommons.org/licenses/by-nc/4.0/legalcode)
